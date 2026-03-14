@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>利用規約 | 朝までそれ正解</title>
+    <link rel="icon" type="image/png" href="icon.png">
+    <style>
+        :root {
+            --primary-bg: #4492ff;
+            --gradient-start: #62fff5;
+            --gradient-mid: #4492ff;
+            --gradient-end: #6f22ff;
+            --glass-bg: rgba(255, 255, 255, 0.15);
+            --glass-border: rgba(255, 255, 255, 0.3);
+            --text-color: #ffffff;
+            --card-bg: rgba(255, 255, 255, 0.95);
+            --card-text: #333333;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(135deg, var(--gradient-start), var(--gradient-mid), var(--gradient-end));
+            background-attachment: fixed;
+            color: var(--text-color);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 90%;
+            margin: 40px auto;
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: 30px;
+            padding: 40px;
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+        }
+
+        .nav-tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+            gap: 10px;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 15px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid var(--glass-border);
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+
+        .nav-link:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .nav-link.active {
+            background: white;
+            color: var(--primary-bg);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            font-weight: 800;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin-top: 10px;
+            border-left: 5px solid var(--primary-bg);
+            padding-left: 15px;
+            margin-bottom: 15px;
+            color: #222;
+        }
+
+        p, li {
+            line-height: 1.8;
+            font-size: 1rem;
+            color: #444;
+        }
+
+        .lang-toggle {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 20px;
+        }
+
+        .lang-btn {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            margin-left: 10px;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+
+        .lang-btn:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        .lang-btn.active {
+            background: white;
+            color: var(--primary-bg);
+        }
+
+        .section-card {
+            background: var(--card-bg);
+            color: var(--card-text);
+            padding: 25px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        [lang="en"] {
+            display: none;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            opacity: 0.7;
+            color: white;
+        }
+        
+        a {
+            color: var(--primary-bg);
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="nav-tabs">
+            <a href="index.html" class="nav-link">プライバシーポリシー</a>
+            <a href="terms.html" class="nav-link active">利用規約</a>
+        </div>
+
+        <div class="lang-toggle">
+            <button class="lang-btn active" onclick="setLang('ja')">日本語</button>
+            <button class="lang-btn" onclick="setLang('en')">English</button>
+        </div>
+
+        <div style="text-align: center; margin-bottom: 20px;">
+            <img src="icon.png" alt="App Icon" style="width: 80px; height: 80px; border-radius: 18px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
+        </div>
+
+        <!-- Japanese Content -->
+        <div id="content-ja" lang="ja">
+            <h1>利用規約</h1>
+            
+            <div class="section-card">
+                <p>TNLiner（以下「当方」）は、iOSアプリ「朝までそれ正解」（以下「本アプリ」）の利用条件を定めるものです。ユーザーの皆様には、本規約に従って本アプリをご利用いただきます。</p>
+            </div>
+
+            <div class="section-card">
+                <h2>第1条（適用）</h2>
+                <p>本規約は、ユーザーと当方との間の本アプリの利用に関わる一切の関係に適用されるものとします。</p>
+            </div>
+
+            <div class="section-card">
+                <h2>第2条（利用環境・通信費）</h2>
+                <p>本アプリの利用にあたっては、別途通信料等がかかる場合があります。これらの通信料等は、ユーザーご自身でのご負担となります。</p>
+            </div>
+
+            <div class="section-card">
+                <h2>第3条（禁止事項）</h2>
+                <p>ユーザーは、本アプリの利用にあたり、以下の行為をしてはなりません。</p>
+                <ul>
+                    <li>法令または公序良俗に違反する行為</li>
+                    <li>犯罪行為に関連する行為</li>
+                    <li>当方のサーバーまたはネットワークの機能を破壊したり、妨害したりする行為</li>
+                    <li>本アプリの運営を妨害するおそれのある行為</li>
+                    <li>他のユーザーに関する情報を不正に収集または蓄積する行為</li>
+                    <li>他のユーザーに成りすます行為</li>
+                    <li>本アプリに関連して、不適切なコンテンツを投稿または送信する行為</li>
+                    <li>その他、当方が不適切と判断する行為</li>
+                </ul>
+            </div>
+
+            <div class="section-card">
+                <h2>第4条（本アプリの提供の停止等）</h2>
+                <p>当方は、システムの保守、停電、天災、その他運用上の理由により、ユーザーに事前に通知することなく本アプリの全部または一部の提供を停止または中断することができるものとします。これによってユーザーに生じた損害について、当方は一切の責任を負いません。</p>
+            </div>
+
+            <div class="section-card">
+                <h2>第5条（保証の否認および免責事項）</h2>
+                <ul>
+                    <li>当方は、本アプリに事実上または法律上の瑕疵（安全性、信頼性、正確性、完全性、有効性、特定の目的への適合性、セキュリティなどに関する欠陥、エラーやバグ、権利侵害などを含みます。）がないことを保証しておりません。</li>
+                    <li>当方は、本アプリに起因してユーザーに生じたあらゆる損害について一切の責任を負いません。</li>
+                </ul>
+            </div>
+
+            <div class="section-card">
+                <h2>第6条（利用規約の変更）</h2>
+                <p>当方は、必要と判断した場合には、ユーザーに通知することなくいつでも本規約を変更することができるものとします。変更後に本アプリを利用した場合、ユーザーは変更後の規約に同意したものとみなされます。</p>
+            </div>
+
+            <div class="section-card">
+                <h2>第7条（お問い合わせ）</h2>
+                <p>本規約または本アプリに関するお問い合わせは、下記の窓口までお願いいたします。</p>
+                <ul>
+                    <li>開発者: TNLiner</li>
+                    <li>お問い合わせフォーム: <a href="https://docs.google.com/forms/d/e/1FAIpQLSfiGLS18LP7awS2iylyguN8PIVi-MDXpJAHaBUOgG-913iU-w/viewform" target="_blank">こちらからお問い合わせください（Googleフォームが開きます）</a></li>
+                </ul>
+            </div>
+
+            <footer>
+                <p>&copy; 2026 TNLiner All rights reserved.</p>
+                <p>最終更新日: 2026年3月14日</p>
+            </footer>
+        </div>
+
+        <!-- English Content -->
+        <div id="content-en" lang="en">
+            <h1>Terms of Service</h1>
+            
+            <div class="section-card">
+                <p>TNLiner (hereinafter referred to as "we", "us", or "our") sets forth the Terms of Service for the iOS application "Asasore" (hereinafter referred to as "this App"). Users are requested to use this App in accordance with these Terms.</p>
+            </div>
+
+            <div class="section-card">
+                <h2>Article 1 (Application)</h2>
+                <p>These Terms shall apply to all relationships between the user and us regarding the use of this App.</p>
+            </div>
+
+            <div class="section-card">
+                <h2>Article 2 (Environment and Communication Costs)</h2>
+                <p>Use of this App may incur separate communication charges. The user is responsible for covering such costs.</p>
+            </div>
+
+            <div class="section-card">
+                <h2>Article 3 (Prohibited Actions)</h2>
+                <p>Users must not engage in any of the following acts when using this App:</p>
+                <ul>
+                    <li>Acts that violate laws and regulations or public order and morals.</li>
+                    <li>Acts related to criminal activities.</li>
+                    <li>Acts that destroy or interfere with the functionality of our servers or networks.</li>
+                    <li>Acts that may interfere with the operation of this App.</li>
+                    <li>Unauthorized collection or accumulation of information about other users.</li>
+                    <li>Impersonating other users.</li>
+                    <li>Posting or transmitting inappropriate content in connection with this App.</li>
+                    <li>Other acts that we deem inappropriate.</li>
+                </ul>
+            </div>
+
+            <div class="section-card">
+                <h2>Article 4 (Suspension of App Provision)</h2>
+                <p>We reserve the right to suspend or interrupt the provision of all or part of this App without prior notice due to system maintenance, power outages, natural disasters, or other operational reasons. We shall not be liable for any damages incurred by the user as a result.</p>
+            </div>
+
+            <div class="section-card">
+                <h2>Article 5 (Disclaimers)</h2>
+                <ul>
+                    <li>We do not guarantee that this App is free from de facto or legal flaws (including security defects, errors, bugs, or infringement of rights).</li>
+                    <li>We shall not be held liable for any damages incurred by the user arising from the use of this App.</li>
+                </ul>
+            </div>
+
+            <div class="section-card">
+                <h2>Article 6 (Changes to the Terms of Service)</h2>
+                <p>We reserve the right to change these Terms at any time without notifying the user. By continuing to use the App after such changes, the user is deemed to have agreed to the modified Terms.</p>
+            </div>
+
+            <div class="section-card">
+                <h2>Article 7 (Contact Information)</h2>
+                <p>For inquiries regarding these Terms or the App, please contact us at:</p>
+                <ul>
+                    <li>Developer: TNLiner</li>
+                    <li>Contact Form: <a href="https://docs.google.com/forms/d/e/1FAIpQLSfiGLS18LP7awS2iylyguN8PIVi-MDXpJAHaBUOgG-913iU-w/viewform" target="_blank">Click here to contact us (Opens Google Forms)</a></li>
+                </ul>
+            </div>
+
+            <footer>
+                <p>&copy; 2026 TNLiner All rights reserved.</p>
+                <p>Last updated: March 14, 2026</p>
+            </footer>
+        </div>
+    </div>
+
+    <script>
+        function setLang(lang) {
+            const jaContent = document.getElementById('content-ja');
+            const enContent = document.getElementById('content-en');
+            const btns = document.querySelectorAll('.lang-btn');
+
+            if (lang === 'ja') {
+                jaContent.style.display = 'block';
+                enContent.style.display = 'none';
+                btns[0].classList.add('active');
+                btns[1].classList.remove('active');
+            } else {
+                jaContent.style.display = 'none';
+                enContent.style.display = 'block';
+                btns[0].classList.remove('active');
+                btns[1].classList.add('active');
+            }
+        }
+    </script>
+</body>
+</html>
